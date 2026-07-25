@@ -41,7 +41,7 @@ pip install -r requirements.txt
 ### 4. Run the Application
 Run the Streamlit dashboard:
 ```bash
-streamlit run app.py
+python -m streamlit run app.py
 ```
 This will automatically open your web browser to `http://localhost:8501`. You can test it by uploading the provided `sample_access.log` file.
 
